@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 # Titanic Survival Prediction
 
 Machine Learning project based on the Kaggle Titanic competition.
@@ -27,4 +25,4 @@ Machine Learning project based on the Kaggle Titanic competition.
 
 ## Dataset
 
-# https://www.kaggle.com/competitions/titanic
+## https://www.kaggle.com/competitions/titanic
